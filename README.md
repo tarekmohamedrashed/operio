@@ -2,6 +2,10 @@
 
 Bilingual (Arabic/English) web app for tracking contracting operations across departments, from technical approval to financial award.
 
+**Live demo:** [operio-ebon.vercel.app](https://operio-ebon.vercel.app)
+
+> The demo runs on free hosting, so the first load may take a few seconds. Demo accounts are listed below.
+
 > **Note:** This is a training/portfolio project built with demo data. It is not affiliated with or endorsed by any government body. Names and logos are used for demonstration purposes only.
 
 ## Screenshots

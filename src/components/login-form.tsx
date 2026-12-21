@@ -96,7 +96,7 @@ export function LoginForm() {
               ))}
             </div>
             <p className="fine">{t("أسيوط ودمياط والبحيرة موظفون في إداراتهم بنفس كلمة المرور.", "Asyut, Damietta, and Beheira sign in as employees of their departments with the same password.")}</p>
-            <p className="fine">+00 000 000 0000 · info.irrigation2@demo@example.com</p>
+            <p className="fine">+00 000 000 0000 · demo@example.com</p>
           </div>
         </div>
       </main>
